@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: janus-test-1-bulk-import-test-1770296780436
+  annotations:
+    github.com/project-slug: janus-test/janus-test-1-bulk-import-test-1770296780436
+spec:
+  type: other
+  lifecycle: unknown
+  owner: user:default/rhdh-qe-2
